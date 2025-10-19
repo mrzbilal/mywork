@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CinePick – Movie Recommendations</title>
+  <link rel="stylesheet" href="style/style.css" />
+</head>
+<body>
+  <header>
+    <h1>CinePick 🎬</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#movies">Movies</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h2>Find Your Next Favorite Movie</h2>
+    <p>Browse by genre and discover amazing films.</p>
+  </section>
+
+  <section id="movies" class="movies-section">
+    <h2>Recommended Movies</h2>
+    <div class="genre-buttons">
+      <button data-genre="all" class="active">All</button>
+      <button data-genre="action">Action</button>
+      <button data-genre="comedy">Comedy</button>
+      <button data-genre="romance">Romance</button>
+      <button data-genre="sci-fi">Sci-Fi</button>
+      <button data-genre="horror">Horror</button>
+      <button data-genre="animation">Animation</button>
+    </div>
+
+    <div class="movie-grid">
+      <!-- Movies inserted here by JS -->
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p>Made by <strong>Your Name</strong> | <a href="https://github.com/yourusername" target="_blank">GitHub</a></p>
+  </footer>
+
+  <script src="script/script.js"></script>
+</body>
+</html>
